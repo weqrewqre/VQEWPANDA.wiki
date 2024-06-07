@@ -1,0 +1,3 @@
+Do you know about pandas? Pandas are very precious and adorable animals. We launched VQEWPANDA to help more people get to know the giant pandas. Of course, the app itself also has a lot of fun. We used the panda as an element and theme, giving it vivid and expressive facial features. On the home page, choose the number you want to search for at one time, and then start the challenge of finding giant pandas. Find them quickly within the time limit. Try to achieve a higher score!
+
+# **Email:[vxsdflkveodgdux@icloud.com](mailto:vxsdflkveodgdux@icloud.com)**
